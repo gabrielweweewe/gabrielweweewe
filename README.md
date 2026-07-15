@@ -56,15 +56,15 @@ Chatbot conversacional desenvolvido com integração à API do ChatGPT, aplicand
 
 ### 🏋️ Treino Verificado
 Sistema para gerenciamento de treinos.
-`[Link do repositório aqui]`
+https://github.com/gabriel-s-amorim/treino-verificado
 
 ### 🛍 Loja Virtual
 Projeto de e-commerce para estudo de arquitetura frontend.
-`[Link do repositório aqui]`
+https://github.com/gabriel-s-amorim/loja-virtual
 
 ### 📋 Hábito Angular
 Aplicação para gerenciamento de hábitos utilizando Angular.
-`[Link do repositório aqui]`
+https://github.com/gabriel-s-amorim/habito-angular
 
 ---
 
