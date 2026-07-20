@@ -99,7 +99,7 @@ https://github.com/gabriel-s-amorim/treino-verificado
   <a href="mailto:ghaamorim338@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white">
   </a>
-  <a href="https://www.linkedin.com/in/gabriel-henrique-494120202">
+  <a href="www.linkedin.com/in/gabriel-henrique-santos-amorim-494120202">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white">
   </a>
 </p>
