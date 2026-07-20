@@ -78,10 +78,6 @@ Atuo desde 2024 liderando equipes técnicas em plataformas de e-commerce, com ex
 
 ## 📂 Outros projetos
 
-### 🤖 Chatbot com API do ChatGPT
-Chatbot conversacional desenvolvido com integração à API do ChatGPT, aplicando lógica de fluxo de conversa e webhooks para processamento de mensagens.
-`[Link do repositório aqui]`
-
 ### 🏋️ Treino Verificado
 Sistema para gerenciamento de treinos.
 https://github.com/gabriel-s-amorim/treino-verificado
